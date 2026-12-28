@@ -1,13 +1,13 @@
 import "./App.css";
-// import About from "./Components/About.js";
+import About from "./Components/About.js";
 import Navbar from "./Components/Navbar.js";
 import TextForm from "./Components/TextForm.js";
 import Alert from "./Components/Alert.js";
-// import {
-//   BrowserRouter as Router,
-//   Routes,
-//   Route
-// } from "react-router-dom";
+import {
+  HashRouter as Router,
+  Routes,
+  Route
+} from "react-router-dom";
 import React, { useState } from "react";
 
 function App() {
@@ -106,16 +106,16 @@ const toggleMode = () => {
 };
   return (
     <>
-      {/* <Router> */}
+      <Router>
         <Navbar title="TextUtils" aboutText="About" mode={mode} toggleMode={toggleMode} forRed={forRed} forGreen={forGreen} forYellow={forYellow}/>
         <Alert alert={alert}/>
         <div className="container my-4">
-          {/* <Routes> */}
-            {/* <Route exact path="/about" element={<About mode={mode} themeColor={themeColor} />} /> */}
-            <TextForm showAlert={showAlert} heading="Enter the text to analyze" mode={mode}/>
-          {/* </Routes> */}
+          <Routes>
+            <Route exact path="/about" element={<About mode={mode} themeColor={themeColor} />} />
+            <Route exact path="/" element={<TextForm showAlert={showAlert} heading="Enter the text to analyze" mode={mode}/>}/>
+          </Routes>
         </div>
-     {/* </Router> */}
+     </Router>
     </>
   );
 }
