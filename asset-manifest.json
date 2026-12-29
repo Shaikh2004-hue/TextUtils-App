@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/TextUtils-App/static/css/main.04ad8308.css",
-    "main.js": "/TextUtils-App/static/js/main.d6cfa665.js",
+    "main.js": "/TextUtils-App/static/js/main.5f23d631.js",
     "static/js/453.8994af9a.chunk.js": "/TextUtils-App/static/js/453.8994af9a.chunk.js",
     "index.html": "/TextUtils-App/index.html",
     "main.04ad8308.css.map": "/TextUtils-App/static/css/main.04ad8308.css.map",
-    "main.d6cfa665.js.map": "/TextUtils-App/static/js/main.d6cfa665.js.map",
+    "main.5f23d631.js.map": "/TextUtils-App/static/js/main.5f23d631.js.map",
     "453.8994af9a.chunk.js.map": "/TextUtils-App/static/js/453.8994af9a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.04ad8308.css",
-    "static/js/main.d6cfa665.js"
+    "static/js/main.5f23d631.js"
   ]
 }
